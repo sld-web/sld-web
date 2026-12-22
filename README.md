@@ -38,7 +38,7 @@ AI-assisted market research and backtesting for XAUUSD and FX - simulated execut
 
 Improving the research and backtesting pipeline behind Aurum AI.
 
-**Contact:** `[add your email / website]`
+**Contact:** `[sadeepl395@gmail.com]`
 
 ---
 
